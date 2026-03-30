@@ -1,0 +1,5 @@
+DEFAULT_ALLOWED_ORIGINS = ["http://localhost:5500"]
+SLUG_GENERATION_ERROR_MESSAGE = "Не удалось сгенерировать slug"
+URL_NOT_FOUND_ERROR_MESSAGE = "Ссылка не существует"
+DEFAULT_SLUG_LENGTH = 6
+MAX_GENERATION_ATTEMPTS = 5

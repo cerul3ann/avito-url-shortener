@@ -1,10 +1,10 @@
 import string
 from secrets import choice
 
-ALPHABET: str = string.ascii_letters + string.digits
+from src.constants import DEFAULT_SLUG_LENGTH
 
-def generate_random_slug():
-    slug = ""
-    for _ in range(6):
-        slug += choice(ALPHABET)
-    return slug
+ALPHABET = string.ascii_letters + string.digits
+
+
+def generate_random_slug(length: int = DEFAULT_SLUG_LENGTH) -> str:
+    return "".join(choice(ALPHABET) for _ in range(length))

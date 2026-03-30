@@ -1,7 +1,12 @@
-from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
+import os
+
+from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine
+
+DEFAULT_DATABASE_URL = "postgresql+asyncpg://postgres:postgres@localhost:5432/postgres"
+DATABASE_URL = os.getenv("DATABASE_URL", DEFAULT_DATABASE_URL)
 
 engine = create_async_engine(
-    url="postgresql+asyncpg://postgres:postgres@localhost:5432/postgres",
+    url=DATABASE_URL,
     pool_size=20,
     max_overflow=30,
 )

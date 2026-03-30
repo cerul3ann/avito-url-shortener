@@ -1,10 +1,10 @@
 class ShortenerBaseError(Exception):
-    pass
+    """Базовая ошибка сервиса сокращения ссылок."""
 
 
 class NoLongUrlFoundError(ShortenerBaseError):
-    pass
+    """Возникает, когда slug не найден в базе данных."""
 
 
 class SlugAlreadyExistsError(ShortenerBaseError):
-    pass
+    """Возникает, когда сгенерированный slug уже существует."""
