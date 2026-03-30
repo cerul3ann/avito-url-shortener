@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/exception.py
+src/main.py
+src/service.py
+src/shortener.py
+src/backend_test_task_avito_url_shortener.egg-info/PKG-INFO
+src/backend_test_task_avito_url_shortener.egg-info/SOURCES.txt
+src/backend_test_task_avito_url_shortener.egg-info/dependency_links.txt
+src/backend_test_task_avito_url_shortener.egg-info/requires.txt
+src/backend_test_task_avito_url_shortener.egg-info/top_level.txt
+src/database/__init__.py
+src/database/crud.py
+src/database/db.py
+src/database/models.py
+tests/test.api.py
+tests/test.service.py

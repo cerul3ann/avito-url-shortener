@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: backend-test-task-avito-url-shortener
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: asyncpg>=0.31.0
+Requires-Dist: fastapi>=0.121.3
+Requires-Dist: greenlet>=3.2.4
+Requires-Dist: httpx>=0.28.1
+Requires-Dist: psycopg>=3.2.13
+Requires-Dist: psycopg2-binary>=2.9.11
+Requires-Dist: pytest>=9.0.1
+Requires-Dist: sqlalchemy>=2.0.44
+Requires-Dist: uvicorn>=0.38.0
+
+backend_test_task_avito_url_shortener
